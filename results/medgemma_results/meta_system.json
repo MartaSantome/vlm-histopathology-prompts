@@ -1,0 +1,3202 @@
+[
+ {
+  "prompt": "meta_system",
+  "image": "0000d563d5cfafc4e68acb7c9829258a298d9b6a.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.0025
+ },
+ {
+  "prompt": "meta_system",
+  "image": "000aa638312a3dad22ef04b8a7df3fc98fc2e7c3.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.0049
+ },
+ {
+  "prompt": "meta_system",
+  "image": "000c3d0468a1a0a7a35a2e453f4b891b3a4e7fb6.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0026
+ },
+ {
+  "prompt": "meta_system",
+  "image": "000c4f225ec3f4d1eaa986d75596cc71e10568b6.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.0026
+ },
+ {
+  "prompt": "meta_system",
+  "image": "000d337132cccccef8b9bbe1f0e5123d13fcb74c.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.0052
+ },
+ {
+  "prompt": "meta_system",
+  "image": "00a092799b526521cdf35aab8ee306041f466f7a.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.0023
+ },
+ {
+  "prompt": "meta_system",
+  "image": "00a0f09c8458a677ec1536338776be16b2f71449.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0036
+ },
+ {
+  "prompt": "meta_system",
+  "image": "00a41ae9577f0df441b8c2794b184f48cd561289.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0034
+ },
+ {
+  "prompt": "meta_system",
+  "image": "00a4898b11a437cda69fc4344b077ec512a27300.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.0028
+ },
+ {
+  "prompt": "meta_system",
+  "image": "00a6f3c301f5e6c1d205d1019e9d81ecb0a5fcb4.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.0011
+ },
+ {
+  "prompt": "meta_system",
+  "image": "00a71623a96e4f8552327af0e4e753bb886cf483.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.0028
+ },
+ {
+  "prompt": "meta_system",
+  "image": "00a82aafb8b90a0f283f46387919930ad95d032a.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0017
+ },
+ {
+  "prompt": "meta_system",
+  "image": "00a8a7581f1c23ea4654ca40b0a6317d2fe7e854.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.0046
+ },
+ {
+  "prompt": "meta_system",
+  "image": "00a8d6ee114e3a5c2c7cfac096f3addc9f78be89.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0076
+ },
+ {
+  "prompt": "meta_system",
+  "image": "00a959287e2d32627a7db60229cded35d66679ff.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.003
+ },
+ {
+  "prompt": "meta_system",
+  "image": "00aa7355e31eef9943c80f6ba86ccb208ffd382a.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0021
+ },
+ {
+  "prompt": "meta_system",
+  "image": "00aa78f05a342349734a337389a52f720d146b8b.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.0046
+ },
+ {
+  "prompt": "meta_system",
+  "image": "00ad141a73aee891a8fc966306a72248416ffbfd.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.0026
+ },
+ {
+  "prompt": "meta_system",
+  "image": "00ad4012cb313a834ce10f2ebc91827fc07be014.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.0014
+ },
+ {
+  "prompt": "meta_system",
+  "image": "00ae167dc5460ac10a178a558d29ee716d54b49d.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.0028
+ },
+ {
+  "prompt": "meta_system",
+  "image": "00ae35818b0dccdfe4ccd8205a799534275d4991.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0012
+ },
+ {
+  "prompt": "meta_system",
+  "image": "00af82e0a81dac1b4ccb4cf585c019e74f11ca2e.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.0012
+ },
+ {
+  "prompt": "meta_system",
+  "image": "00b0856f488890abb5243b2b69f1a737bf80ffb4.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0032
+ },
+ {
+  "prompt": "meta_system",
+  "image": "00b0c43c34b3b673cb522b2fd547b49265e4512f.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.0056
+ },
+ {
+  "prompt": "meta_system",
+  "image": "00b0d29d89154ae845cd616e7bd85cdfcec15f43.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.0034
+ },
+ {
+  "prompt": "meta_system",
+  "image": "00b1caf608b2e26137c5ba030d2ef6ec973fe557.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0026
+ },
+ {
+  "prompt": "meta_system",
+  "image": "00b3aa58a2057450bbe99359ac8e25586d335e4e.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0018
+ },
+ {
+  "prompt": "meta_system",
+  "image": "00b3adc1f9a1bf8208a6ff786260941bc89482a7.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.0016
+ },
+ {
+  "prompt": "meta_system",
+  "image": "00b4efb5172bbfd043074795d9f1108c81798616.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0028
+ },
+ {
+  "prompt": "meta_system",
+  "image": "00b509c447808548bbdae925224cb37c3ad537b2.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0038
+ },
+ {
+  "prompt": "meta_system",
+  "image": "00b55e9b2650cf3c646d5b74ca9c49cf7aa2c59d.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.0022
+ },
+ {
+  "prompt": "meta_system",
+  "image": "00b56822160e07482ba799d9abc6684e07280578.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0016
+ },
+ {
+  "prompt": "meta_system",
+  "image": "00b57a918d25233c74ae84cbbf34b039ac1f56c9.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.0025
+ },
+ {
+  "prompt": "meta_system",
+  "image": "00b5f06d9d618e5d4f380b603a2ec082990dcf3d.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.003
+ },
+ {
+  "prompt": "meta_system",
+  "image": "00b850a46b69f9be4b21d09748ed6a64e9ba38f9.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0012
+ },
+ {
+  "prompt": "meta_system",
+  "image": "00b9614d385877aa3e9c7a5d3f89720a1e60c605.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0016
+ },
+ {
+  "prompt": "meta_system",
+  "image": "00ba015bf839a6762c1f0fc45114c3499c9db294.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.003
+ },
+ {
+  "prompt": "meta_system",
+  "image": "00bb66bf3459d7e742b42adab53a7820b3eb2f3c.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.0034
+ },
+ {
+  "prompt": "meta_system",
+  "image": "00bdc3d722110e05e3152ec48237a9db4601fe30.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.0018
+ },
+ {
+  "prompt": "meta_system",
+  "image": "00c05e1527a98f87708681500964a42daa596618.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0016
+ },
+ {
+  "prompt": "meta_system",
+  "image": "00c09692dff276f33c9e18dfeaefa02db93f5a44.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.0038
+ },
+ {
+  "prompt": "meta_system",
+  "image": "00c17c4b29502e98c3b1156c44d08037df938ba1.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0023
+ },
+ {
+  "prompt": "meta_system",
+  "image": "00c35e20e9c917e27773148b8aeaf694d0498038.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.0014
+ },
+ {
+  "prompt": "meta_system",
+  "image": "00c37bfd185781b2495d84f4fd0c716fe7dcaabf.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.0022
+ },
+ {
+  "prompt": "meta_system",
+  "image": "00c5ca00f26cfff62fb38db87a2a0fdd247bf763.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0019
+ },
+ {
+  "prompt": "meta_system",
+  "image": "00c7db8ae959451e32c3aa7bc5c7f1a09d06b461.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.003
+ },
+ {
+  "prompt": "meta_system",
+  "image": "00c9047eaf9077ea50feb045bd5f01d0981489a3.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0021
+ },
+ {
+  "prompt": "meta_system",
+  "image": "00c9f38dd043d3005774ee6e0503efaafeee993b.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.0046
+ },
+ {
+  "prompt": "meta_system",
+  "image": "00ca64b823fd75e153616210db8955b1eec41f3d.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.0018
+ },
+ {
+  "prompt": "meta_system",
+  "image": "00ca88e0c43d37eda7378c5704f3aa44bea2a8a5.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0032
+ },
+ {
+  "prompt": "meta_system",
+  "image": "00cd5d5d38af74967ba72ed2a25eb5ddce8a5326.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.003
+ },
+ {
+  "prompt": "meta_system",
+  "image": "00cfc2103fab7d8e381199195ae8c0cc70e97af4.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.0028
+ },
+ {
+  "prompt": "meta_system",
+  "image": "00d13f51030be21ef20dda4d0c69203369aa9eb5.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.0023
+ },
+ {
+  "prompt": "meta_system",
+  "image": "00d2121cc0798e51e7e69d4b34386b86d4ca0142.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.0016
+ },
+ {
+  "prompt": "meta_system",
+  "image": "00d2829488dd886d1a4b1fe123d69602c5d6e883.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.0022
+ },
+ {
+  "prompt": "meta_system",
+  "image": "00d2bb487e781fb2aaf73db1aa246f7b638e0e9e.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.0016
+ },
+ {
+  "prompt": "meta_system",
+  "image": "00d3f91f8e98543e8a7a74a61c3f6158bf981509.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.0023
+ },
+ {
+  "prompt": "meta_system",
+  "image": "00d4f78182a5c60615fcc6d50b442d18982b2ed0.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.003
+ },
+ {
+  "prompt": "meta_system",
+  "image": "00d5093a907227c87f42ea9568ba31a1fea432c1.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.0015
+ },
+ {
+  "prompt": "meta_system",
+  "image": "00d837544676977b1ea067cabc75cf9ea26b026c.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0028
+ },
+ {
+  "prompt": "meta_system",
+  "image": "00d91a97c4e540bf235f26334b7d2e067bba6bc9.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.0014
+ },
+ {
+  "prompt": "meta_system",
+  "image": "00db940c52c291e7da4a287dfd87e0742213eaa7.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.0026
+ },
+ {
+  "prompt": "meta_system",
+  "image": "00dbff5312ee7e731d33ef705d7d384ef2743f0a.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.0026
+ },
+ {
+  "prompt": "meta_system",
+  "image": "00de5250c8de66fa6f3a5356b97047b4eff15115.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.0034
+ },
+ {
+  "prompt": "meta_system",
+  "image": "00de78fec324c2816b4592dc9accdd81fd645cba.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0032
+ },
+ {
+  "prompt": "meta_system",
+  "image": "00e1b4f15431c5d8d27bb8b696fd9453ec24bbe3.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.0011
+ },
+ {
+  "prompt": "meta_system",
+  "image": "00e248988be549bb91973bcc36e771fbd5e3e95a.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.0028
+ },
+ {
+  "prompt": "meta_system",
+  "image": "00e4cea3aa5d304bae8b9b2f4a15cb95d1da4e85.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.0018
+ },
+ {
+  "prompt": "meta_system",
+  "image": "00e65965e28761008f628681caba74f9e8e80898.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0036
+ },
+ {
+  "prompt": "meta_system",
+  "image": "00e6a13d13ee528db97258599a2c75035a76ee8a.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.0036
+ },
+ {
+  "prompt": "meta_system",
+  "image": "00e83ffb49800dc3a24eb04f8d512b712b526223.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.0046
+ },
+ {
+  "prompt": "meta_system",
+  "image": "00ea47eb753eb665d5fdb70491bd0bc3d46e8251.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.0028
+ },
+ {
+  "prompt": "meta_system",
+  "image": "00ec6091df2253ad22596b452fc5e05b7ae73e26.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.0015
+ },
+ {
+  "prompt": "meta_system",
+  "image": "00ec9925878b274f99d65d99f8dfe94feddf7b4c.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.0032
+ },
+ {
+  "prompt": "meta_system",
+  "image": "00edd94a500f18b3ce7176160943a9f7e36e0f72.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.0017
+ },
+ {
+  "prompt": "meta_system",
+  "image": "00efe48baba18afb57870a5e8ae6bbabbe59ddf1.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0046
+ },
+ {
+  "prompt": "meta_system",
+  "image": "00f625db474e030a3a69f8d99d90f58434bdcc61.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.0036
+ },
+ {
+  "prompt": "meta_system",
+  "image": "00f629beb6d3fc63385330fa32711ff69611dcb6.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0081
+ },
+ {
+  "prompt": "meta_system",
+  "image": "01f1f91b459119481eb3e2ca6d78d97c9653113e.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0041
+ },
+ {
+  "prompt": "meta_system",
+  "image": "033943abd1b88eb71f63b6f8399522eff95f690f.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0043
+ },
+ {
+  "prompt": "meta_system",
+  "image": "037421ccb87c2589abfdfafaddf303834108acbb.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0034
+ },
+ {
+  "prompt": "meta_system",
+  "image": "038781bda49123cb803180405f85c4623458bbd5.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.0049
+ },
+ {
+  "prompt": "meta_system",
+  "image": "038788a7a072b9a5b1d548f0f1a0cf5caccaa1c0.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.003
+ },
+ {
+  "prompt": "meta_system",
+  "image": "038872d224d174a47b86a8752d45db528e458d21.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.0091
+ },
+ {
+  "prompt": "meta_system",
+  "image": "039056ad15a16aa605e8d0866a40311c1d0dc419.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0032
+ },
+ {
+  "prompt": "meta_system",
+  "image": "040497e05e0c1986ded898d66d52498e887e7d68.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0022
+ },
+ {
+  "prompt": "meta_system",
+  "image": "040642ec45d008c045bcad0ef79fdf0edd30a0d1.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.0028
+ },
+ {
+  "prompt": "meta_system",
+  "image": "0547fa7cf6052430765e4aa6e0982fad4b330842.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0028
+ },
+ {
+  "prompt": "meta_system",
+  "image": "06a8a9b6310175c4481fcdda9db7cde1bdafdf1b.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.0025
+ },
+ {
+  "prompt": "meta_system",
+  "image": "0a02b46d8ee8f3778230bb8cb263bb151e075e05.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.003
+ },
+ {
+  "prompt": "meta_system",
+  "image": "0a04c86cdae93a3b8c717ed841ffc7cade6970b4.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0032
+ },
+ {
+  "prompt": "meta_system",
+  "image": "0a04e3f3e02e167c1cc4c0b11bc5e2bcd04bcee7.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.0028
+ },
+ {
+  "prompt": "meta_system",
+  "image": "0a064da689851f6da7ce910022d61bbaf9938e53.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.001
+ },
+ {
+  "prompt": "meta_system",
+  "image": "0a08e17083f91e83c0bbbc64479d263f58d12143.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.0012
+ },
+ {
+  "prompt": "meta_system",
+  "image": "0a0bd016a9f4058f109f3b23ed9363bc11d69107.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.0015
+ },
+ {
+  "prompt": "meta_system",
+  "image": "0a16d39298d7dfcc64a8f401ddab83cacf9b32b6.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.0032
+ },
+ {
+  "prompt": "meta_system",
+  "image": "0a2ee9968c4793036a4d749b3e86ca8f7fbe52cb.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0016
+ },
+ {
+  "prompt": "meta_system",
+  "image": "0a3376a1bb237ff8f2cb0858399a954688dfd41a.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0023
+ },
+ {
+  "prompt": "meta_system",
+  "image": "0a35c316a006ca31a9ff2a888c9d583abd30216c.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.0022
+ },
+ {
+  "prompt": "meta_system",
+  "image": "0a3af0eb3074b84a41e3f179428243cf4efc3c23.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0016
+ },
+ {
+  "prompt": "meta_system",
+  "image": "0a3e00185cae5c331bfe88350c704bb4f9587b73.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0081
+ },
+ {
+  "prompt": "meta_system",
+  "image": "0a3e311028fac8297dc11605b499e7bad4ed72f3.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.0056
+ },
+ {
+  "prompt": "meta_system",
+  "image": "0a3ed3e8f240aba9119c9d2d41197e00cdbd4242.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.0038
+ },
+ {
+  "prompt": "meta_system",
+  "image": "0a3f853bc0a7ec4311ad25aa7af8451231f5d936.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0032
+ },
+ {
+  "prompt": "meta_system",
+  "image": "0a3f899e7c0b32e28298f137b34574dd61259b02.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0036
+ },
+ {
+  "prompt": "meta_system",
+  "image": "0a40665ea1ef239d378b01dec359643a77a3338d.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.0022
+ },
+ {
+  "prompt": "meta_system",
+  "image": "0a42a414277b847a847c15827c2c7b578a93f4c9.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0017
+ },
+ {
+  "prompt": "meta_system",
+  "image": "0a46d49d024e638309eb007f74d15190f14bcbf6.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.0013
+ },
+ {
+  "prompt": "meta_system",
+  "image": "0a47eea09142f320343d318f2cd546c596f02e93.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.0025
+ },
+ {
+  "prompt": "meta_system",
+  "image": "0a49750d84963958b90524b47609d53507472832.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.0015
+ },
+ {
+  "prompt": "meta_system",
+  "image": "0a4a4bd457c9720697e2562018b4e30d8ca0b774.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0019
+ },
+ {
+  "prompt": "meta_system",
+  "image": "0a4aa25081863716a7100fe255d4bdf51eeffa5d.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0041
+ },
+ {
+  "prompt": "meta_system",
+  "image": "0a4b1a00ff8bb802c6d47147c0c05fc027f5144a.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0056
+ },
+ {
+  "prompt": "meta_system",
+  "image": "0a4b38a4f601f664dbe662af609d59ba8c7c4a49.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0049
+ },
+ {
+  "prompt": "meta_system",
+  "image": "0a4c576706626061798e64c5a50d858007ceb8be.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0019
+ },
+ {
+  "prompt": "meta_system",
+  "image": "0a4c5f07bc69ab3f919c26f9af7fa7ddd18034e0.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0056
+ },
+ {
+  "prompt": "meta_system",
+  "image": "0a4c607cff4fe8c208e663b1229da8a8b92c16ca.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0022
+ },
+ {
+  "prompt": "meta_system",
+  "image": "0a4cdf01cc6d331014bfbec245f3021df6242bc4.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0038
+ },
+ {
+  "prompt": "meta_system",
+  "image": "0a4d15e736e9abd77ca433a7b3d96e4814e6dd22.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0034
+ },
+ {
+  "prompt": "meta_system",
+  "image": "0a4e5350b1d0fa52dc1e51cd0e575f1d2f3c64e9.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.003
+ },
+ {
+  "prompt": "meta_system",
+  "image": "0a4e96bf4911648a1b0161fe8605dc5e325cffe3.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0041
+ },
+ {
+  "prompt": "meta_system",
+  "image": "0a4ea87ceed0c02a0b681cd5c9b01e78cc8f9f5f.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.003
+ },
+ {
+  "prompt": "meta_system",
+  "image": "0a4ebfe4dad7e71480cd3f8b598ed73d43bd127b.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0032
+ },
+ {
+  "prompt": "meta_system",
+  "image": "0a4ee5d0880e5ddd7b751a8bdf910df85e15d1ff.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.0032
+ },
+ {
+  "prompt": "meta_system",
+  "image": "0a4ef073128f2a32404e78e8542fede356a8c315.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0032
+ },
+ {
+  "prompt": "meta_system",
+  "image": "0a4f2e9d8b3d547080d192b6113e14ebebcff0c4.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0022
+ },
+ {
+  "prompt": "meta_system",
+  "image": "0a5025ff3ff78ea29486469c13d2b8ac2d11838c.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.0019
+ },
+ {
+  "prompt": "meta_system",
+  "image": "0a531bc2b391354827cfc8daaef182b78af30f9a.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0015
+ },
+ {
+  "prompt": "meta_system",
+  "image": "0a538e4cb87eb623a8ed4427956e3e8a8a77eba9.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.0015
+ },
+ {
+  "prompt": "meta_system",
+  "image": "0a54b8355e3aa15da17c8786e1dd6f5fdc2a643b.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.0023
+ },
+ {
+  "prompt": "meta_system",
+  "image": "0a570d4ab413c658c4307c0527ff4e96fa35e33e.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.0025
+ },
+ {
+  "prompt": "meta_system",
+  "image": "0a58f0aa6203572496b43a9ae3f8aa4ad9f556bb.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.0016
+ },
+ {
+  "prompt": "meta_system",
+  "image": "0a5c059da0ebc6872530c4b83d9bc520a998465b.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0038
+ },
+ {
+  "prompt": "meta_system",
+  "image": "0a5cb77f00a425fefc5bcf0879253d6ac8d6cde2.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.0034
+ },
+ {
+  "prompt": "meta_system",
+  "image": "0a66fc0eca8174c873dda6c9690511046439b93f.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.0025
+ },
+ {
+  "prompt": "meta_system",
+  "image": "0a69b9f84e03c295a01d7c06fc77930094c4a926.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.0043
+ },
+ {
+  "prompt": "meta_system",
+  "image": "0a6f713776866ca4d5e21db2e86120fcc1409f99.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.0043
+ },
+ {
+  "prompt": "meta_system",
+  "image": "0a70c5ffb432f5246dfa3cebd25df377b5752f51.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.0014
+ },
+ {
+  "prompt": "meta_system",
+  "image": "0a71f9d05d5526563a2bddd43771f85a46eccf7f.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.0026
+ },
+ {
+  "prompt": "meta_system",
+  "image": "0a7a7ee4b98ae73a5d1b5b181be15f6e6c9e3cff.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0013
+ },
+ {
+  "prompt": "meta_system",
+  "image": "0a7c7fce25c3ebe47136dd6ff732d4ac1d0f74ac.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.0023
+ },
+ {
+  "prompt": "meta_system",
+  "image": "0a7cabeddbe07bfe48d779c9ff5a5093c54a9506.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.003
+ },
+ {
+  "prompt": "meta_system",
+  "image": "0a855cb5c4331ea9a9cfdd1867ff3c160ede2966.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.0023
+ },
+ {
+  "prompt": "meta_system",
+  "image": "0a866cd7b1bba5135144e57c0f6430b1120a7b52.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0014
+ },
+ {
+  "prompt": "meta_system",
+  "image": "0a891dc2ad3ae0ca8a755dcb4cba970c2431270f.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.0023
+ },
+ {
+  "prompt": "meta_system",
+  "image": "0a8fd2957817395cca4aa20b02e0b0806e73d636.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.0015
+ },
+ {
+  "prompt": "meta_system",
+  "image": "0a91ac75eda31655f2e37ff4a9689a464ca6c418.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.0014
+ },
+ {
+  "prompt": "meta_system",
+  "image": "0a932448d25d0dc2e5180b94779a45846606c2bc.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.0016
+ },
+ {
+  "prompt": "meta_system",
+  "image": "0a9395248b7832856864684c9faa110cf8338461.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.0025
+ },
+ {
+  "prompt": "meta_system",
+  "image": "0a95dfa713cbe203653e8f72ea67a939d66edc9b.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.003
+ },
+ {
+  "prompt": "meta_system",
+  "image": "0a99c697ba3e23eae4f219bcfa9fef0595372abb.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0019
+ },
+ {
+  "prompt": "meta_system",
+  "image": "0a9a48207fbc296cfb56234b435d8b6f9ae1e353.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0015
+ },
+ {
+  "prompt": "meta_system",
+  "image": "0a9abb482b3afcb916de6e0b950f3514aec3e557.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0017
+ },
+ {
+  "prompt": "meta_system",
+  "image": "0a9d04fb8c255495cf0690c30450c6185165b06d.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0019
+ },
+ {
+  "prompt": "meta_system",
+  "image": "0a9d15bea0c0dc35d4b52f861df14cffcfb08214.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.0016
+ },
+ {
+  "prompt": "meta_system",
+  "image": "0a9e281d89d4b762427ddaf8764e7a2c62daeba6.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.0021
+ },
+ {
+  "prompt": "meta_system",
+  "image": "0aa40ddcdc9bd4c0fa39886bae24c00bba433a47.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.0017
+ },
+ {
+  "prompt": "meta_system",
+  "image": "0aa62bf7d354423fb313758ccc70cd356d932235.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.0034
+ },
+ {
+  "prompt": "meta_system",
+  "image": "0aa70981a589c0891d2cf927fa9609d58f5a2dad.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.0028
+ },
+ {
+  "prompt": "meta_system",
+  "image": "0aa7feabb39825428f43a0137260de969d292b0b.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.001
+ },
+ {
+  "prompt": "meta_system",
+  "image": "0aa89193a2aed4993b61aa29a3bc5818a472f446.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.0021
+ },
+ {
+  "prompt": "meta_system",
+  "image": "0aad2466daecadfc9b47fdf2070bdc04670bc3b1.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0012
+ },
+ {
+  "prompt": "meta_system",
+  "image": "0aaed2c73ce911d8f96ced7b7c0377b40736bb65.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.0021
+ },
+ {
+  "prompt": "meta_system",
+  "image": "0ab4f797931cf455c3eef62bb75cc2610d56f06b.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0016
+ },
+ {
+  "prompt": "meta_system",
+  "image": "0acd883b0281fcd72d73e024837fa5f3e4139455.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0034
+ },
+ {
+  "prompt": "meta_system",
+  "image": "0acdbe1e2bb51a2ed0e51b02c0e7fe14909e6cd5.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0038
+ },
+ {
+  "prompt": "meta_system",
+  "image": "0ace3e348093a91671bd69d60c63192b18fadcbc.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0067
+ },
+ {
+  "prompt": "meta_system",
+  "image": "0ace7ee78233ac5acd8d84d96a544a5248cb8de2.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0026
+ },
+ {
+  "prompt": "meta_system",
+  "image": "0acfef5563eae6034d5529d1ee47bf5ebdd08fa8.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.0015
+ },
+ {
+  "prompt": "meta_system",
+  "image": "0acff5e411429d1182fdf1151f852640ea0932ab.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0034
+ },
+ {
+  "prompt": "meta_system",
+  "image": "0ad00be0c37383a4239fc440fd05cb2072c55bc2.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0025
+ },
+ {
+  "prompt": "meta_system",
+  "image": "0ad00da78cd583a34f6638d77f21b8efc52706de.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0026
+ },
+ {
+  "prompt": "meta_system",
+  "image": "0ad0a93569e96a95ed1e777b983452e9dbd445f9.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0046
+ },
+ {
+  "prompt": "meta_system",
+  "image": "0ad16355d3703c80bce0864c7e965a1848dd4f0d.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0036
+ },
+ {
+  "prompt": "meta_system",
+  "image": "0ad245eff97bc6bd9dcb3093d2ff622b4fb5ee52.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0038
+ },
+ {
+  "prompt": "meta_system",
+  "image": "0ad3864665586070dfb550518d7bd1c2e686b960.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0049
+ },
+ {
+  "prompt": "meta_system",
+  "image": "0ad3af300dccdd42fc26f26b8d09c96f3c66a290.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.003
+ },
+ {
+  "prompt": "meta_system",
+  "image": "0ad5e30f6186b1bebf1f2b0c029e30f05ffef141.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0049
+ },
+ {
+  "prompt": "meta_system",
+  "image": "0ad727a2f248113959d41b48d812c06a1a59413d.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0036
+ },
+ {
+  "prompt": "meta_system",
+  "image": "0ad954cab4acc5abd157d069d53dfbf3859b000f.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0076
+ },
+ {
+  "prompt": "meta_system",
+  "image": "0ad975e8426cad742d7410044369e735cd896b79.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0026
+ },
+ {
+  "prompt": "meta_system",
+  "image": "0ada17502e9d863c444f4eff741c41e701f9c8e8.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0025
+ },
+ {
+  "prompt": "meta_system",
+  "image": "0ada49225d57f8fedb27cf10f8e403703a8bbb5e.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0041
+ },
+ {
+  "prompt": "meta_system",
+  "image": "0adf3bbdd61eda813880eaeb3fdae0bf2016b4b3.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0032
+ },
+ {
+  "prompt": "meta_system",
+  "image": "0ae10b7f5f66647807f58d0c3f4ca1467d106666.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0097
+ },
+ {
+  "prompt": "meta_system",
+  "image": "0ae18c163520198b54a21caf7faba5bfd5b5fe87.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.0043
+ },
+ {
+  "prompt": "meta_system",
+  "image": "0ae3bf6cb87fe3ee1af4694fa963947df7e386ba.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0025
+ },
+ {
+  "prompt": "meta_system",
+  "image": "0ae3c4604399dfb77bfb53166028fa6e8563eb90.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.0032
+ },
+ {
+  "prompt": "meta_system",
+  "image": "0ae66adae03c6abbada90c3054a98c4d6a4c01d8.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0046
+ },
+ {
+  "prompt": "meta_system",
+  "image": "0ae69d67112641895a296ce5b64b2f173f140c23.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.003
+ },
+ {
+  "prompt": "meta_system",
+  "image": "0ae7c4f376616596a7bc85b1d7bc8aecb0d983b8.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0032
+ },
+ {
+  "prompt": "meta_system",
+  "image": "0aea075cbba2dd070b80f3552a6b9f57b3bb1afc.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.0026
+ },
+ {
+  "prompt": "meta_system",
+  "image": "0aea9e76d4a897501447bab3ba0d90f9d8c44b3b.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0025
+ },
+ {
+  "prompt": "meta_system",
+  "image": "0aed9b506c99a10e3ec4cacc51b2dd4323972fc9.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.0036
+ },
+ {
+  "prompt": "meta_system",
+  "image": "0aeed64613679a6b320592c0fed4f811692b0020.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0041
+ },
+ {
+  "prompt": "meta_system",
+  "image": "0af339463b3b270213cd5f3edf51f60d3bb81ea0.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0032
+ },
+ {
+  "prompt": "meta_system",
+  "image": "0af353532bb50fe064b069ade5d2c09e0c60871f.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.0022
+ },
+ {
+  "prompt": "meta_system",
+  "image": "0af4555c529b2cc9000b0ab560f8fdee7cdd6d4f.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.0026
+ },
+ {
+  "prompt": "meta_system",
+  "image": "0af5a6383a08e13d5416c2d3eb96f480a955f6cb.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.0018
+ },
+ {
+  "prompt": "meta_system",
+  "image": "0af6b4b2b42a40926f82a0ef9fe3ba65b74de1d6.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0028
+ },
+ {
+  "prompt": "meta_system",
+  "image": "0af6da7bddf0cfcdfe45f9b6302ffcf05616fad8.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0038
+ },
+ {
+  "prompt": "meta_system",
+  "image": "0af7be8280a26ec7ad64b0339453c8eb8afa578a.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.0014
+ },
+ {
+  "prompt": "meta_system",
+  "image": "0af897452c0d285dcdac89c68bd77fe5e0daaa4f.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.0036
+ },
+ {
+  "prompt": "meta_system",
+  "image": "0af8b2194f214967853f316ce8cba0903dad5838.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0041
+ },
+ {
+  "prompt": "meta_system",
+  "image": "0af9119ab8f8e0b56a258a0b32f79125258f3b9e.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.0015
+ },
+ {
+  "prompt": "meta_system",
+  "image": "0af961c696889ee66fa70051e053c8b6f7884def.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0036
+ },
+ {
+  "prompt": "meta_system",
+  "image": "0af9997f3faa222111481f749ffd8f405e2535cf.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0043
+ },
+ {
+  "prompt": "meta_system",
+  "image": "0af9c9a0ff9a6dcfed12446643dc53a7e3ea05d1.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0025
+ },
+ {
+  "prompt": "meta_system",
+  "image": "0afb1f6ec4411fb6c08d3e44d65838caaee94947.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.0046
+ },
+ {
+  "prompt": "meta_system",
+  "image": "0afba47c6d2facbda2bec288a3d85e3d3520df91.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0028
+ },
+ {
+  "prompt": "meta_system",
+  "image": "0afbd2eb936dcf7359586264a3ffa3ec033f3312.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0023
+ },
+ {
+  "prompt": "meta_system",
+  "image": "0afc2b10dc3b14a4cdb6ddea248dd163b4d90b6d.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0041
+ },
+ {
+  "prompt": "meta_system",
+  "image": "0afcbfdcb0c932d8146981f5c71d1bd2c0370bbe.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.0028
+ },
+ {
+  "prompt": "meta_system",
+  "image": "0afcd057f7a81350929525b3b9e7ca38e1ec104b.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.0022
+ },
+ {
+  "prompt": "meta_system",
+  "image": "0afcee9475ec82a9f7333010a30f0492de1859a6.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.0025
+ },
+ {
+  "prompt": "meta_system",
+  "image": "0afcfc7dc651eb218c89761567fda12fa4770418.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0032
+ },
+ {
+  "prompt": "meta_system",
+  "image": "0afd2374f284b2d8831c80295e1b0b29f5f80b10.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.0028
+ },
+ {
+  "prompt": "meta_system",
+  "image": "0b01d5985230374871bae463aeb22d0953cae699.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0046
+ },
+ {
+  "prompt": "meta_system",
+  "image": "0b0a202242c544929116caf6537022d49e641a85.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0036
+ },
+ {
+  "prompt": "meta_system",
+  "image": "0b0a800db9171cfcd75c4ef33da9b8ad95460c03.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0023
+ },
+ {
+  "prompt": "meta_system",
+  "image": "0b0c04be3a19f00e47c49b9f626b575b54204d10.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0032
+ },
+ {
+  "prompt": "meta_system",
+  "image": "0b0eab1781ef15a79f933602e80bc142a211e4b4.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0063
+ },
+ {
+  "prompt": "meta_system",
+  "image": "0b0f6d6c8eac766fdcc2fa4c63887ecbbad4019a.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0038
+ },
+ {
+  "prompt": "meta_system",
+  "image": "0b1a36c1ce9011866b5ecfe7ad07c1b89c42b0b9.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0059
+ },
+ {
+  "prompt": "meta_system",
+  "image": "0b1c564877f7922e665699d7fe21e60d0144cd43.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0017
+ },
+ {
+  "prompt": "meta_system",
+  "image": "0b1f12c68d8e5718100fc7f46de6c97f7d00dfff.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.0022
+ },
+ {
+  "prompt": "meta_system",
+  "image": "0b1f1bd5766b6b535acff271718fca8a6f510154.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.0022
+ },
+ {
+  "prompt": "meta_system",
+  "image": "0b1f2b71867e5f0209759ff3892acbdb308aa869.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.0025
+ },
+ {
+  "prompt": "meta_system",
+  "image": "0b2f42ebd41e4b730c012efe0dce289ff74e3a6c.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.0014
+ },
+ {
+  "prompt": "meta_system",
+  "image": "0b344be143acd541b36d7e2a84dbaea2b0ef80ca.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.0019
+ },
+ {
+  "prompt": "meta_system",
+  "image": "0b4456b559bdb61deb17ba2394d99aeea6428fe6.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.0021
+ },
+ {
+  "prompt": "meta_system",
+  "image": "0b5da49be47d077619578a511d2f541044ec5b5b.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.0021
+ },
+ {
+  "prompt": "meta_system",
+  "image": "0b732e6459b3e51852de806d1ef66c268dbaa246.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0012
+ },
+ {
+  "prompt": "meta_system",
+  "image": "0bec9d4b24e797cfc1a5fdeee56a42d8636875c9.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0026
+ },
+ {
+  "prompt": "meta_system",
+  "image": "0c05bda93b4f78e1d18c3e9e405952472551b7ae.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0018
+ },
+ {
+  "prompt": "meta_system",
+  "image": "0c813a81bfdd8b81ad8f40eb765853119d41e846.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.0021
+ },
+ {
+  "prompt": "meta_system",
+  "image": "0c8785da9d72738c64b192fef89cf1fc5e846906.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0026
+ },
+ {
+  "prompt": "meta_system",
+  "image": "0c9e57bb065f2d549f1d104864c1eae54dbfaec4.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0013
+ },
+ {
+  "prompt": "meta_system",
+  "image": "1752e064ab2805fb4601fe7a5b9f99a1c7d1764d.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.0016
+ },
+ {
+  "prompt": "meta_system",
+  "image": "19225a6a309224123a495c4a841a58db477012a0.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0021
+ },
+ {
+  "prompt": "meta_system",
+  "image": "1c8f9b1cb57497ac412da190939555673e18b607.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.0019
+ },
+ {
+  "prompt": "meta_system",
+  "image": "27913a7a6fc1e4d3c7270f849606025dbb8e3d7d.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.0018
+ },
+ {
+  "prompt": "meta_system",
+  "image": "2ca93307af2a142694c80bf68ea5cd980da0e27a.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.0041
+ },
+ {
+  "prompt": "meta_system",
+  "image": "2cdcb79fb2fb03bda735f74b2b15c272644d772b.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.003
+ },
+ {
+  "prompt": "meta_system",
+  "image": "304526c6fd465f272b37ec7af3ea4b0329b8c3bd.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0025
+ },
+ {
+  "prompt": "meta_system",
+  "image": "31c310bda8099b597afad484cd8fa1a6094373ba.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0019
+ },
+ {
+  "prompt": "meta_system",
+  "image": "32800567a3311bf2135fc9a8390244d867f8a563.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.0043
+ },
+ {
+  "prompt": "meta_system",
+  "image": "33495d28530630c5556f5de29486b9ef7079f008.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0025
+ },
+ {
+  "prompt": "meta_system",
+  "image": "33509a0e9fce23ede417c75dfecdb15474005388.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.0036
+ },
+ {
+  "prompt": "meta_system",
+  "image": "33550a0f0ce3267beda28756bac44a27c4693b3d.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0038
+ },
+ {
+  "prompt": "meta_system",
+  "image": "33605bb5442f8639130365468a7ec71af51496fb.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0034
+ },
+ {
+  "prompt": "meta_system",
+  "image": "33625abde0bd66e1c8c09e9cd699769c208f6d14.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0032
+ },
+ {
+  "prompt": "meta_system",
+  "image": "33698f17bdf2f092ca3fcb4a8dee5428ed246245.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0023
+ },
+ {
+  "prompt": "meta_system",
+  "image": "33709b53ac7342569e20726de88ba72596ff9bda.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0043
+ },
+ {
+  "prompt": "meta_system",
+  "image": "33744fef836204a279e232f6cfe36996c6ff005c.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0028
+ },
+ {
+  "prompt": "meta_system",
+  "image": "33765e4355225612a4e1f3bde2913e0f0b654c35.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0036
+ },
+ {
+  "prompt": "meta_system",
+  "image": "33898cede33164f59a8fd71afc283790d98d88f8.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0052
+ },
+ {
+  "prompt": "meta_system",
+  "image": "34007ce4ee80c80347a4cf9ca078582bdcf1c771.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.0038
+ },
+ {
+  "prompt": "meta_system",
+  "image": "34029e9d628ea75c23fd6bcc2b25b062df930d9b.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0026
+ },
+ {
+  "prompt": "meta_system",
+  "image": "34054d8fc877408703fa79416854e605edc86429.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0012
+ },
+ {
+  "prompt": "meta_system",
+  "image": "34058c2fe64e2e324d538d462b70ab06d0012e4f.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0025
+ },
+ {
+  "prompt": "meta_system",
+  "image": "34078aeb5eaf3bd24b84997b37492cd96cc9fd18.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0041
+ },
+ {
+  "prompt": "meta_system",
+  "image": "34080a5de0cdb9623d3d59fe7c558a9feb683293.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.0034
+ },
+ {
+  "prompt": "meta_system",
+  "image": "34113b403b5d9dea310a70f14d13e315acb7e085.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0049
+ },
+ {
+  "prompt": "meta_system",
+  "image": "34158be4424d7b8b4b23f81cae612ec83d92cfa0.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0052
+ },
+ {
+  "prompt": "meta_system",
+  "image": "34190e6677a002b32037b08e8bf58c71101d5364.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0043
+ },
+ {
+  "prompt": "meta_system",
+  "image": "34194ab3f998b0c1ef318f47f58ab676d68780fe.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0038
+ },
+ {
+  "prompt": "meta_system",
+  "image": "34279f0ecb0ff6fca6f7b91a0e817c2a23ec9ec7.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0015
+ },
+ {
+  "prompt": "meta_system",
+  "image": "34319b38e3a0535817ab453c02c094d1a40afb86.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0043
+ },
+ {
+  "prompt": "meta_system",
+  "image": "34336fc6bf500433480b1381e7c1663629e0929f.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0028
+ },
+ {
+  "prompt": "meta_system",
+  "image": "34397a6d7ba07bd940f22f08485b1d274a9b3ebf.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0034
+ },
+ {
+  "prompt": "meta_system",
+  "image": "34424ed56aecb602d3f81b8b39af2c025ddc54a6.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.0034
+ },
+ {
+  "prompt": "meta_system",
+  "image": "34433fad67800ba6801252af11aa81922a875f0f.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0025
+ },
+ {
+  "prompt": "meta_system",
+  "image": "34457d6f615aa8dddf3f8edf91c5282d99100d6b.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.003
+ },
+ {
+  "prompt": "meta_system",
+  "image": "34464eba844a973695c6dc4f73c115d02ad01c01.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0032
+ },
+ {
+  "prompt": "meta_system",
+  "image": "34494c29d7cbb2a40d6c5decce2ad87f30dec486.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.0034
+ },
+ {
+  "prompt": "meta_system",
+  "image": "34572be59568d13581f3d9a49deef0474d3f1b88.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.003
+ },
+ {
+  "prompt": "meta_system",
+  "image": "34647af79b7e2b3319d5058b11a6e9bf15212b9a.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0026
+ },
+ {
+  "prompt": "meta_system",
+  "image": "34840f54df4f4059ea1a8165e34f8bb85bf273e7.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0036
+ },
+ {
+  "prompt": "meta_system",
+  "image": "34901cb48759d4d4dbac366b76789dbff3c4d12f.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.0028
+ },
+ {
+  "prompt": "meta_system",
+  "image": "35011dc4896f3c3b063897b527ff9fb12ee1cfe3.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0046
+ },
+ {
+  "prompt": "meta_system",
+  "image": "35234f8a4d95811cb5daf17dcc49371b6691d82a.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0049
+ },
+ {
+  "prompt": "meta_system",
+  "image": "35246d6405f080a57505e2e4d8ec0fa9df33e7e3.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0063
+ },
+ {
+  "prompt": "meta_system",
+  "image": "35256ddbc77ee36bec54dbc1d69517aba2814123.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.0038
+ },
+ {
+  "prompt": "meta_system",
+  "image": "35259bc6217634ff94cbae0fc3b970e62e5deb16.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0032
+ },
+ {
+  "prompt": "meta_system",
+  "image": "35311f93b6b6e48605ed25cce8397dff95af3658.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.0028
+ },
+ {
+  "prompt": "meta_system",
+  "image": "35452fdcd8aeec8e2eb4e2e7beb457de9630eeab.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0028
+ },
+ {
+  "prompt": "meta_system",
+  "image": "35475b4c788db520fe00e29d7d5abd0001787c3c.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.003
+ },
+ {
+  "prompt": "meta_system",
+  "image": "35504b28b40adf57b6ecb9fd64bfc94e121479d1.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.0063
+ },
+ {
+  "prompt": "meta_system",
+  "image": "35516bc92f0a14a7ec24d66780648d51d5ac7223.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0022
+ },
+ {
+  "prompt": "meta_system",
+  "image": "35532b00bf5a7e68d5aee4494ba42eda5da56aa0.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.0034
+ },
+ {
+  "prompt": "meta_system",
+  "image": "35591bbe0df77d0e80dba4f19dd09aec8037fcae.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.0028
+ },
+ {
+  "prompt": "meta_system",
+  "image": "35595ae88d0dbaea60525ff50cbad9f3ca14ad70.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0022
+ },
+ {
+  "prompt": "meta_system",
+  "image": "35696bb408872a6ae52fb2f0ce9092818edec28c.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0038
+ },
+ {
+  "prompt": "meta_system",
+  "image": "35966fc73f5a58a2bf784bc35f38c811c7d56414.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.003
+ },
+ {
+  "prompt": "meta_system",
+  "image": "36025e67e761395d4853ad584e73f710e5f5b928.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0036
+ },
+ {
+  "prompt": "meta_system",
+  "image": "36057ececabe7522523ae08508b7d60238ff69ec.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0023
+ },
+ {
+  "prompt": "meta_system",
+  "image": "36151d95f1822a759c9fb695ab9daa52a5084252.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.0049
+ },
+ {
+  "prompt": "meta_system",
+  "image": "36241e9451c1ce8d5d0324bab3f1a4eea13476bd.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0043
+ },
+ {
+  "prompt": "meta_system",
+  "image": "36250a4faae23365aeb7ae867883805404001303.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0032
+ },
+ {
+  "prompt": "meta_system",
+  "image": "36278f5d14bfc8ab5c9d0df58c248ee9ed7f74c0.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0052
+ },
+ {
+  "prompt": "meta_system",
+  "image": "36286a7f0301e4d986e1284a9f3449cb78f41326.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.003
+ },
+ {
+  "prompt": "meta_system",
+  "image": "37362e1997c0c4894ccf23aabff26d55840d19a3.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0043
+ },
+ {
+  "prompt": "meta_system",
+  "image": "37915f0142bb50e9e4ab66bab1528c34230668c7.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0023
+ },
+ {
+  "prompt": "meta_system",
+  "image": "37918ef40c2e3879c4b60d89604e53cfd2b37334.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0025
+ },
+ {
+  "prompt": "meta_system",
+  "image": "3851ae00f8b3fdb29d69867eb06c7afed10b6c10.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0036
+ },
+ {
+  "prompt": "meta_system",
+  "image": "38804a284f4f6042b61ff285d5ded742a4792aa7.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0036
+ },
+ {
+  "prompt": "meta_system",
+  "image": "38941ec4ef9917c4094b391cc9a13dcc8d9d9131.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0056
+ },
+ {
+  "prompt": "meta_system",
+  "image": "39048f6bb6250f6a47861af57aa32e0e1668a897.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0046
+ },
+ {
+  "prompt": "meta_system",
+  "image": "39282ca961c5f05133ac0f646591bc217253cd9a.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0025
+ },
+ {
+  "prompt": "meta_system",
+  "image": "39310a0a0b325772d1b9348a6422f8e12adbd69a.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0036
+ },
+ {
+  "prompt": "meta_system",
+  "image": "39399bd4b203aab434025e3011b0cbfb7c8692d4.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0023
+ },
+ {
+  "prompt": "meta_system",
+  "image": "39530d40fbf766f64a85bceb0da2acbabb479721.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0041
+ },
+ {
+  "prompt": "meta_system",
+  "image": "39683d4d62e0225decab150d6a7441e79f369303.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0036
+ },
+ {
+  "prompt": "meta_system",
+  "image": "39696b0e7306895891a9d14fbe038498debe240b.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0032
+ },
+ {
+  "prompt": "meta_system",
+  "image": "39766c0e644849dcd11cba3358ea598e46cf2b54.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0025
+ },
+ {
+  "prompt": "meta_system",
+  "image": "39775bd0c2f2bf0596a9a67f06432828ca3a18bf.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0043
+ },
+ {
+  "prompt": "meta_system",
+  "image": "39782e45fed4bb27dfb8a99e1dab2a001a0db6f9.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0036
+ },
+ {
+  "prompt": "meta_system",
+  "image": "39883d2d3b2e0b1d3f3e2ed4b1a7ab084be5d4bd.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0032
+ },
+ {
+  "prompt": "meta_system",
+  "image": "3c7a946a1a81761cec0bfc108760bf6e26fff559.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.0036
+ },
+ {
+  "prompt": "meta_system",
+  "image": "3f4f008d8080681bb082a24447734e2d16509519.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0019
+ },
+ {
+  "prompt": "meta_system",
+  "image": "3f6c91e7da85dafdb926cd0d09a5bfe55e8847cd.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0021
+ },
+ {
+  "prompt": "meta_system",
+  "image": "40041a44346257297c75c7b6ac70b4b4411e35b3.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0038
+ },
+ {
+  "prompt": "meta_system",
+  "image": "40222f46aab1b88deebaab8f2af12c3f00b91a52.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.0036
+ },
+ {
+  "prompt": "meta_system",
+  "image": "40265cc9fcaf4361cca086cca3aa6f4b6846aec1.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0036
+ },
+ {
+  "prompt": "meta_system",
+  "image": "40346fc66e6d28fc5df7990e3ec78034291a17ff.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0026
+ },
+ {
+  "prompt": "meta_system",
+  "image": "40544f3da54710256bdedab13dec12cc1f6d744d.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.0022
+ },
+ {
+  "prompt": "meta_system",
+  "image": "40864d95aae3990ace24c01e152e524963543d9d.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.003
+ },
+ {
+  "prompt": "meta_system",
+  "image": "40880a3ee705b19ba7517018749104c65678bae6.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0036
+ },
+ {
+  "prompt": "meta_system",
+  "image": "40891c7474ae120e72be106e4babce1ce2e92190.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.0026
+ },
+ {
+  "prompt": "meta_system",
+  "image": "41166bf4de6210b3e4a00f5e64836f654ce2c69f.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0034
+ },
+ {
+  "prompt": "meta_system",
+  "image": "41174dea9360556275333f8634944b28d3941c5e.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0038
+ },
+ {
+  "prompt": "meta_system",
+  "image": "41481cae7b305f8f6e474a82ddc73f59d6927cb9.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0032
+ },
+ {
+  "prompt": "meta_system",
+  "image": "41601f5e5f99a8acbdadc18531912152289e4cde.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.0026
+ },
+ {
+  "prompt": "meta_system",
+  "image": "41932c46edbb09bc9eb82992145d73fcb774209a.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0056
+ },
+ {
+  "prompt": "meta_system",
+  "image": "419a5e38840877bd754c42685fe2fd90fa500224.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.0026
+ },
+ {
+  "prompt": "meta_system",
+  "image": "41a9b93fedd631db689a7c1e172f96cb9b890b8f.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0056
+ },
+ {
+  "prompt": "meta_system",
+  "image": "41ce1a317e06e2ff52dc0ba51737f4f0f256bc96.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.003
+ },
+ {
+  "prompt": "meta_system",
+  "image": "42002fdca3256db943f79fee798549b3ec529eec.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0059
+ },
+ {
+  "prompt": "meta_system",
+  "image": "42149be79d9d3e4911ce8df9f67e62984c250fe0.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0025
+ },
+ {
+  "prompt": "meta_system",
+  "image": "44e8e1272e01cdb39f3c6f675fc6c4d75b891f50.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.0014
+ },
+ {
+  "prompt": "meta_system",
+  "image": "45a6aaab20e6e6f18de0101aae4f1b979d6c3458.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.0034
+ },
+ {
+  "prompt": "meta_system",
+  "image": "4cd013c7746adf2acafed5fb562a74e7a6dbc72d.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0034
+ },
+ {
+  "prompt": "meta_system",
+  "image": "4f44f7a7cf38744706e24ab10b30b14a8107bf8d.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0023
+ },
+ {
+  "prompt": "meta_system",
+  "image": "4fd93cf11b59d1ee78b1a62e9a949207f1596311.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.003
+ },
+ {
+  "prompt": "meta_system",
+  "image": "5025a260fab876965bb51183b059caadd8b5ad10.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0026
+ },
+ {
+  "prompt": "meta_system",
+  "image": "504a3c48d3b646df30b404ae348b1970c74944c6.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.0023
+ },
+ {
+  "prompt": "meta_system",
+  "image": "568cbea1e66ce7c27c0c30dc01d73c4de7b0a147.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0016
+ },
+ {
+  "prompt": "meta_system",
+  "image": "57da9ef982a48da2e590107d851f4ffa3044f0af.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0021
+ },
+ {
+  "prompt": "meta_system",
+  "image": "593d5ebe5a87daa2f4b142f606ad29fb51da9b0f.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.0019
+ },
+ {
+  "prompt": "meta_system",
+  "image": "5a51e5d48f9be7a3ebbb9e5ea78246f75bf655c1.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.0019
+ },
+ {
+  "prompt": "meta_system",
+  "image": "5d82b78312fd06dbdd6ad8380804c8793f0cb784.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.0023
+ },
+ {
+  "prompt": "meta_system",
+  "image": "66a17f943698657798dcfc2719dbd77afe67e6ed.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0016
+ },
+ {
+  "prompt": "meta_system",
+  "image": "6701f34a4640864db00c1afe62c04927aa569898.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.003
+ },
+ {
+  "prompt": "meta_system",
+  "image": "68ad9092293902ada9d82f6c7faaa0e5d42ab6eb.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.0022
+ },
+ {
+  "prompt": "meta_system",
+  "image": "6a33e3394aafa260fbe263140ee889d333e2ed43.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0015
+ },
+ {
+  "prompt": "meta_system",
+  "image": "6be2d144dddcf9ce6a9ae561aa925359afe9c228.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0016
+ },
+ {
+  "prompt": "meta_system",
+  "image": "6c9622492c78be6c727733a46f5c2a18c912c46c.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0022
+ },
+ {
+  "prompt": "meta_system",
+  "image": "6e45b5029f14491e91cfdf58ff564d998b4a1f1f.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0032
+ },
+ {
+  "prompt": "meta_system",
+  "image": "717b9950e41902ee13ff93f2fbb297feb9a637d7.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.0038
+ },
+ {
+  "prompt": "meta_system",
+  "image": "71c8994774fbb3674d11f6e20e6fed8a917f87b1.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0028
+ },
+ {
+  "prompt": "meta_system",
+  "image": "76d66c1fc4d02b17bc7d1a5460ca6d73ad1740a9.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.0018
+ },
+ {
+  "prompt": "meta_system",
+  "image": "7853899e4b4f2a5ca842151f6b1acf31f8780f5b.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0034
+ },
+ {
+  "prompt": "meta_system",
+  "image": "7e10013c219514c5b882671fb56b858167cbc716.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.0012
+ },
+ {
+  "prompt": "meta_system",
+  "image": "810f887da45a9a8728106bc4554d21ffbe08bae6.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.0015
+ },
+ {
+  "prompt": "meta_system",
+  "image": "8eb5a377482f66ffeff84f100a650f6aec475716.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0009
+ },
+ {
+  "prompt": "meta_system",
+  "image": "8f4d06ff34517e5586ae3e5bfbf89a9b9562693f.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0016
+ },
+ {
+  "prompt": "meta_system",
+  "image": "9066b83dcdfe223c78af862dc923ccd8faee7b94.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0036
+ },
+ {
+  "prompt": "meta_system",
+  "image": "957680772387c6a4a4bd7ab078cbd75553e010f6.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0041
+ },
+ {
+  "prompt": "meta_system",
+  "image": "963fce0fdcfe34677210da17eee2b9477e5ceca4.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.0018
+ },
+ {
+  "prompt": "meta_system",
+  "image": "9804af974ab61acff16ba0cc3fd65cd3246293a0.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.0013
+ },
+ {
+  "prompt": "meta_system",
+  "image": "99aa01b28bb24eedc389c0adb9b199b2a68c44fa.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.0015
+ },
+ {
+  "prompt": "meta_system",
+  "image": "a4ae72ebf6000206faca71ef18a8717b498436c2.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0067
+ },
+ {
+  "prompt": "meta_system",
+  "image": "a6a9901d038a083722b70250e2dc3941018f4d14.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0036
+ },
+ {
+  "prompt": "meta_system",
+  "image": "ad0cc72ee7a085bc4387e573232cecb72262646b.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0023
+ },
+ {
+  "prompt": "meta_system",
+  "image": "af49db6316ec718c23d84611f6ba5e97bfe5fd7b.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0056
+ },
+ {
+  "prompt": "meta_system",
+  "image": "b1147be2b8d4ea81449c810e41df2dceebe07a4c.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0023
+ },
+ {
+  "prompt": "meta_system",
+  "image": "b38a5079f39fec114aa2c440aa299e9b225f01e0.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.0026
+ },
+ {
+  "prompt": "meta_system",
+  "image": "bfc4de32e606bfab5a9dee7aeabbdc3468dc67c0.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0026
+ },
+ {
+  "prompt": "meta_system",
+  "image": "bfd29913b95cbf47629154c43c27f9061e4321ed.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.0025
+ },
+ {
+  "prompt": "meta_system",
+  "image": "c12f8fd3f5c3c3603e38be4f46f7650bba31f0fa.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0025
+ },
+ {
+  "prompt": "meta_system",
+  "image": "c20b7fdd42aba15e5647c28a57c771080431c70b.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0043
+ },
+ {
+  "prompt": "meta_system",
+  "image": "c393702d823ebcb3e413128ae5bb442e6a1924b5.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0026
+ },
+ {
+  "prompt": "meta_system",
+  "image": "c7856d331e3d91ec7cbb6b97001dffe0324629d1.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0046
+ },
+ {
+  "prompt": "meta_system",
+  "image": "cc11593e6367391e6e88b65d22799a952735dca5.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.0043
+ },
+ {
+  "prompt": "meta_system",
+  "image": "cd8c2f5f7c79a05e1f32218d028d6a89311c8f75.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.0021
+ },
+ {
+  "prompt": "meta_system",
+  "image": "cea0abd7b5d3c1516430c22173f8c8e1dd1583f9.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0022
+ },
+ {
+  "prompt": "meta_system",
+  "image": "cf088a5c45c9c1bd225eb00e9ade590901531135.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.0015
+ },
+ {
+  "prompt": "meta_system",
+  "image": "d0ed6dc9f853f0f4e93580c8ad885589c8d044ee.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.0019
+ },
+ {
+  "prompt": "meta_system",
+  "image": "d4b96389a4d63a4ae95a161d4fc5dcd8c446de6a.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.0026
+ },
+ {
+  "prompt": "meta_system",
+  "image": "d50eae11bbeaf091c76d30a4a6a7989c7254bf07.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0028
+ },
+ {
+  "prompt": "meta_system",
+  "image": "d72493fda47555dc8e20ab23ce4d98bcfe875955.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.0034
+ },
+ {
+  "prompt": "meta_system",
+  "image": "d84b6d8f98381179fa0ea0ebf1083b209586cf2c.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.0022
+ },
+ {
+  "prompt": "meta_system",
+  "image": "d9ae0f03b467fcfe553fe0db4b03f39747c9d565.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.0063
+ },
+ {
+  "prompt": "meta_system",
+  "image": "da8f5f7fb8a6492954303a423acd16280509c1ba.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.0016
+ },
+ {
+  "prompt": "meta_system",
+  "image": "e61e28b2f8c38993f95adf241abc50ecc4fe610f.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0012
+ },
+ {
+  "prompt": "meta_system",
+  "image": "e634df1cdea10196339a1d8d2c4d355aa6411a49.png",
+  "free_text": "No",
+  "text_answer": "No",
+  "forced_decision": "No",
+  "p_yes": 0.0014
+ },
+ {
+  "prompt": "meta_system",
+  "image": "e85fc1f39c075a9727970ea0c274a777420026a5.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0026
+ },
+ {
+  "prompt": "meta_system",
+  "image": "eef63690b67425f3e93c299c2398f2cc29c9dac0.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0014
+ },
+ {
+  "prompt": "meta_system",
+  "image": "fe66b9655e66c07196ec4362aed84b63e0edba4e.png",
+  "free_text": "[SYSTEM CONFIGURATION]\n- System Mode: Automated Binary Histopathology Classifier.\n- Core Objective: Identify malignant cells within 96x96 pixel histopathological patches where sample status is unknown",
+  "text_answer": "no valid answer",
+  "forced_decision": "No",
+  "p_yes": 0.0012
+ }
+]
